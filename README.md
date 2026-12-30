@@ -27,6 +27,10 @@ This project is released under the [MIT License](LICENSE).
 
 Copyright (c) 2026 Sustainability Directorate, Institute of Advanced Intelligence and Computing (IAIC), Agency for Science, Technology and Research (A*STAR).
 
+# Archived version
+
+The version used in the paper (v1.0.0) is archived at Zenodo: https://doi.org/10.5281/zenodo.25780092
+
 # Citation
 
 Pao-Hsiung Chiu, Jian Cheng Wong, Chin Chun Ooi, Chang Wei, Yuchen Fan, Yew-Soon Ong, _"Scale-PINN: Learning Efficient Physics-Informed Neural Networks Through Sequential Correction"_. https://arxiv.org/abs/2602.19475
